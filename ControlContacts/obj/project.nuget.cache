@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "uv0HeZPDxB0=",
+  "success": true,
+  "projectFilePath": "E:\\Projects\\ControlContacts\\ControlContacts\\ControlContacts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\izake\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
